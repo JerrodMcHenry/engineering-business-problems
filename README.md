@@ -26,11 +26,10 @@ The series will explore:
 
 ### Python
 
-| #   | Topic                  | Resources                                                                                                                                                                                                                |
-| --- | ---------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| 01  | Python Data Structures | [Notebook](python/01-data-structures/lesson.ipynb) · [Lesson](python/01-data-structures/README.md) · [Article](https://dev.to/jerrodmchenry/choosing-the-right-python-data-structure-a-real-world-business-approach-cnd) |
-
-| 02 | Python Mutability and Copying | [Notebook](python/02-mutability-and-copying/lesson.ipynb) | [Lesson](python/02-mutability-and-copying/README.md) | [Article](https://dev.to/jerrodmchenry/python-mutability-when-a-small-change-causes-a-big-problem-5c73) |
+| #   | Topic                         | Resources                                                                                                                                                                                                                  |
+| --- | ----------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 01  | Python Data Structures        | [Notebook](python/01-data-structures/lesson.ipynb) · [Lesson](python/01-data-structures/README.md) · [Article](https://dev.to/jerrodmchenry/choosing-the-right-python-data-structure-a-real-world-business-approach-cnd)   |
+| 02  | Python Mutability and Copying | [Notebook](python/02-mutability-and-copying/lesson.ipynb) · [Lesson](python/02-mutability-and-copying/README.md) · [Article](https://dev.to/jerrodmchenry/python-mutability-when-a-small-change-causes-a-big-problem-5c73) |
 
 ## How to Use This Repository
 
