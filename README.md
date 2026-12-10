@@ -33,6 +33,7 @@ The series will explore:
 | 03  | Functions and Business Logic  | [Notebook](python/03-functions-and-business-logic/lesson.ipynb) · [Lesson](python/03-functions-and-business-logic/README.md) · [Article](https://dev.to/jerrodmchenry/python-functions-turning-business-rules-into-reusable-code-3kc5) |
 | 04  | Exception Handling            | [Notebook](python/04-exception-handling/lesson.ipynb) · [Lesson](python/04-exception-handling/README.md) · [Article](https://dev.to/jerrodmchenry/python-exception-handling-building-software-that-handles-failure-3ng)                |
 | 05  | Files and JSON                | [Notebook](python/05-files-and-json/lesson.ipynb) · [Lesson](python/05-files-and-json/README.md) · [Article](https://dev.to/jerrodmchenry/python-files-and-json-how-business-systems-exchange-data-3e06)                               |
+| 06  | Type Hints                    | [Notebook](python/06-type-hints/lesson.ipynb) · [Lesson](python/06-type-hints/README.md) · [Article](https://dev.to/jerrodmchenry/python-type-hints-making-software-contracts-clearer-5ii)                                             |
 
 ## How to Use This Repository
 
