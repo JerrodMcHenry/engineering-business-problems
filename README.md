@@ -31,6 +31,7 @@ The series will explore:
 | 01  | Python Data Structures        | [Notebook](python/01-data-structures/lesson.ipynb) · [Lesson](python/01-data-structures/README.md) · [Article](https://dev.to/jerrodmchenry/choosing-the-right-python-data-structure-a-real-world-business-approach-cnd)               |
 | 02  | Python Mutability and Copying | [Notebook](python/02-mutability-and-copying/lesson.ipynb) · [Lesson](python/02-mutability-and-copying/README.md) · [Article](https://dev.to/jerrodmchenry/python-mutability-when-a-small-change-causes-a-big-problem-5c73)             |
 | 03  | Functions and Business Logic  | [Notebook](python/03-functions-and-business-logic/lesson.ipynb) · [Lesson](python/03-functions-and-business-logic/README.md) · [Article](https://dev.to/jerrodmchenry/python-functions-turning-business-rules-into-reusable-code-3kc5) |
+| 04  | Exception Handling            | [Notebook](python/04-exception-handling/lesson.ipynb) · [Lesson](python/04-exception-handling/README.md) · [Article](https://dev.to/jerrodmchenry/python-exception-handling-building-software-that-handles-failure-3ng)                |
 
 ## How to Use This Repository
 
