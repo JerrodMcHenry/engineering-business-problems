@@ -32,6 +32,7 @@ The series will explore:
 | 02  | Python Mutability and Copying | [Notebook](python/02-mutability-and-copying/lesson.ipynb) · [Lesson](python/02-mutability-and-copying/README.md) · [Article](https://dev.to/jerrodmchenry/python-mutability-when-a-small-change-causes-a-big-problem-5c73)             |
 | 03  | Functions and Business Logic  | [Notebook](python/03-functions-and-business-logic/lesson.ipynb) · [Lesson](python/03-functions-and-business-logic/README.md) · [Article](https://dev.to/jerrodmchenry/python-functions-turning-business-rules-into-reusable-code-3kc5) |
 | 04  | Exception Handling            | [Notebook](python/04-exception-handling/lesson.ipynb) · [Lesson](python/04-exception-handling/README.md) · [Article](https://dev.to/jerrodmchenry/python-exception-handling-building-software-that-handles-failure-3ng)                |
+| 05  | Files and JSON                | [Notebook](python/05-files-and-json/lesson.ipynb) · [Lesson](python/05-files-and-json/README.md) · [Article](https://dev.to/jerrodmchenry/python-files-and-json-how-business-systems-exchange-data-3e06)                               |
 
 ## How to Use This Repository
 
